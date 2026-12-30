@@ -1,0 +1,96 @@
+[
+  {
+    "name": "PySide6-Essentials",
+    "version": "6.12.1",
+    "licenses": [
+      "PySide6-Essentials\\licenses\\LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "name": "shiboken6",
+    "version": "6.12.1",
+    "licenses": [
+      "shiboken6\\licenses\\LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "name": "opencv-python-headless",
+    "version": "5.1.0.95",
+    "licenses": [
+      "opencv-python-headless\\LICENSE-3RD-PARTY.txt",
+      "opencv-python-headless\\LICENSE.txt"
+    ]
+  },
+  {
+    "name": "numpy",
+    "version": "2.6.0",
+    "licenses": [
+      "numpy\\licenses\\LICENSE.txt",
+      "numpy\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING",
+      "numpy\\licenses\\numpy\\_core\\src\\highway\\LICENSE",
+      "numpy\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt",
+      "numpy\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md",
+      "numpy\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE",
+      "numpy\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md",
+      "numpy\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt",
+      "numpy\\licenses\\numpy\\ma\\LICENSE",
+      "numpy\\licenses\\numpy\\random\\LICENSE.md",
+      "numpy\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md",
+      "numpy\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md",
+      "numpy\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md",
+      "numpy\\licenses\\numpy\\random\\src\\philox\\LICENSE.md",
+      "numpy\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md",
+      "numpy\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md"
+    ]
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "licenses": [
+      "requests\\licenses\\LICENSE",
+      "requests\\licenses\\NOTICE"
+    ]
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "licenses": [
+      "charset-normalizer\\licenses\\LICENSE"
+    ]
+  },
+  {
+    "name": "idna",
+    "version": "3.22",
+    "licenses": [
+      "idna\\licenses\\LICENSE.md"
+    ]
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.1",
+    "licenses": [
+      "urllib3\\licenses\\LICENSE.txt"
+    ]
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "licenses": [
+      "certifi\\licenses\\LICENSE"
+    ]
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3",
+    "licenses": [
+      "pyinstaller\\licenses\\COPYING.txt"
+    ]
+  },
+  {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.11",
+    "licenses": [
+      "pyinstaller-hooks-contrib\\licenses\\LICENSE"
+    ]
+  }
+]
